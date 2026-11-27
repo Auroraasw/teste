@@ -53,5 +53,12 @@ class PedidoTest {
         pedido.removerItem(produto);
         assertEquals(0, pedido.getQuantidadeItens());
     }
+    @Test
+    void CalculoValorTotal(){
+        Pedido pedido = new Pedido();
+        Produto produto1 = new Produto("Estrogonofe", BigDecimal.valueOf(10), true);
+        Produto produto2 = new Produto("Arroz", BigDecimal.valueOf(5), true);
+        Produto produto3 = new Produto("Feijão", BigDecimal.valueOf(7), true);
 
+    }
 }
